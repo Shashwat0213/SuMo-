@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4f5">
+<title>Us ❤️ | 9 Months of Love</title>
+<style>
+:root{--rose:#c94f70;--deep:#713449;--ink:#3d2930;--cream:#fff8f5;--pink:#fde8ec;--gold:#c69a58}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+button{font:inherit;cursor:pointer}.topbar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(16px,5vw,60px);background:#fffaf7ed;backdrop-filter:blur(12px);border-bottom:1px solid #f1dce0}
+.brand{font-size:1.2rem;color:var(--deep);font-weight:bold;letter-spacing:.04em}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #e8c5ce;background:#fff;border-radius:30px;padding:8px 15px;color:var(--deep);font-size:.88rem}.btn.primary{background:var(--rose);border-color:var(--rose);color:white}.wrap{width:min(1080px,92%);margin:auto}
+.hero{padding:50px 0 38px;text-align:center}.eyebrow{color:var(--rose);letter-spacing:.22em;text-transform:uppercase;font:600 .76rem Arial,sans-serif}.hero h1{font-size:clamp(2.7rem,8vw,5.8rem);line-height:1.05;color:var(--deep);margin:10px 0}.hero h2{font-size:clamp(1.2rem,3vw,1.8rem);font-weight:normal;margin:12px 0;color:#8e5365}.names{font:600 1rem Arial,sans-serif;letter-spacing:.08em;color:var(--deep);margin:18px 0 25px}
+.hero-photo{width:min(760px,100%);margin:0 auto 22px;position:relative;border:9px solid white;border-radius:18px;box-shadow:0 18px 50px #74374a22;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(135deg,#f6dfe5,#fff8f5)}
+.photo{width:100%;height:100%;object-fit:cover;display:block}.placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#986b79;padding:20px;font:1rem Arial,sans-serif}.placeholder b{font-size:2.2rem}.hero-photo img:not([src=""])+.placeholder{display:none}
+.lead{max-width:690px;margin:20px auto;color:#77515d;font-size:1.1rem}.date-pill{display:inline-block;border:1px solid #e7c7cf;border-radius:30px;padding:7px 17px;color:var(--deep);font: .85rem Arial,sans-serif;background:#fff}
+section{padding:62px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{margin-bottom:7px}.section-head h2{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;color:var(--deep);margin:0}.section-head p{color:#98727e;margin:10px 0 0}
+.count-card{background:linear-gradient(135deg,#713449,#a84c68);color:white;border-radius:24px;padding:34px 20px;text-align:center;box-shadow:0 16px 38px #71344925}.count-card h2{font-size:1.5rem;font-weight:normal;margin:0 0 20px}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:650px;margin:auto}.timebox{background:#ffffff18;border:1px solid #ffffff30;border-radius:15px;padding:15px 5px}.timebox strong{display:block;font:700 clamp(1.7rem,5vw,2.6rem) Arial,sans-serif}.timebox span{font: .72rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.count-note{margin:20px 0 0;color:#f9e7eb}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.memory{background:white;padding:10px 10px 17px;border-radius:17px;box-shadow:0 8px 25px #71344912}.memory-photo{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:11px;background:#f8e8ec}.memory-photo img{width:100%;height:100%;object-fit:cover;display:block}.memory-photo .placeholder{font-size:.9rem}.memory h3{color:var(--deep);font-size:1.15rem;margin:12px 5px 0;text-align:center;font-weight:normal}
+.story{max-width:760px;margin:auto;position:relative}.story:before{content:"";position:absolute;left:17px;top:5px;bottom:5px;width:2px;background:#e8c3ce}.story-item{position:relative;padding:0 0 28px 55px}.story-item:before{content:"";position:absolute;left:9px;top:7px;width:18px;height:18px;border-radius:50%;background:var(--rose);border:4px solid #f8dfe5}.story-date{font: .78rem Arial,sans-serif;color:var(--rose);letter-spacing:.12em;text-transform:uppercase}.story-item h3{margin:4px 0;color:var(--deep);font-size:1.3rem}.story-item p{margin:0;color:#765965}
+.letter{max-width:760px;margin:auto;background:white;border:1px solid #f0dce1;border-radius:20px;padding:clamp(22px,5vw,45px);box-shadow:0 12px 32px #71344910}.letter p{color:#6d4a55}.letter .sign{color:var(--rose);font-style:italic;font-size:1.2rem}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.reason{background:white;border:1px solid #f1dce1;border-radius:15px;padding:18px}.reason b{display:block;color:#d28a9e;font:700 1.5rem Arial,sans-serif}.reason p{margin:6px 0 0;color:#765965}
+footer{text-align:center;padding:42px 15px 55px;background:#f9e9ec;color:#815365}footer .heart{font-size:2rem;color:var(--rose)}footer h2{font-size:2rem;color:var(--deep);margin:4px}
+[data-edit].editing{outline:2px dashed #d36b87;outline-offset:4px;border-radius:4px;cursor:text}
+.edit-hint{display:none;text-align:center;color:#9b5c70;font: .8rem Arial,sans-serif;margin:8px}.editing-on .edit-hint{display:block}
+@media(max-width:720px){.memories{grid-template-columns:repeat(2,1fr)}.reasons{grid-template-columns:repeat(2,1fr)}.hero{padding-top:35px}.hero-photo{aspect-ratio:4/5}}
+@media(max-width:420px){.memories{gap:10px}.memory{padding:7px 7px 12px}.memory h3{font-size:1rem}.reasons{grid-template-columns:1fr}.timer{gap:6px}.timebox{padding:12px 2px}.timebox span{font-size:.62rem}.brand{font-size:1rem}.btn{padding:7px 10px;font-size:.8rem}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Us ❤️</div>
+  <div class="actions">
+    <button class="btn" id="editBtn">✏️ Edit Mode</button>
+    <button class="btn primary" id="saveBtn">💾 Save</button>
+    <button class="btn" id="resetBtn">↺ Reset</button>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow">A little page, a lot of love</div>
+    <h1>Happy Anniversary</h1>
+    <h2>9 Months of Us</h2>
+    <div class="names"><span data-edit data-key="yourName">Tumhara Naam</span> &nbsp; ♡ &nbsp; <span data-edit data-key="theirName">Uska Naam</span></div>
+    <div class="hero-photo">
+      <img class="photo" src="images/hero.jpg" alt="Humari sabse pyaari photo">
+      <div class="placeholder"><b>📷</b>Hero photo yahan dikhegi<br><small>images/hero.jpg upload karein</small></div>
+    </div>
+    <p class="lead" data-edit data-key="lead">Har din tumhare saath ek nayi kahani hai. 5 March ko jo shuru hua tha, woh aaj 9 mahine baad aur bhi khoobsurat ho gaya hai.</p>
+    <span class="date-pill">💍 5 • 03 • 2026</span>
+  </div>
+
+  <section class="wrap">
+    <div class="count-card">
+      <h2>Together since 5 March 2026</h2>
+      <div class="timer">
+        <div class="timebox"><strong id="days">0</strong><span>Days</span></div>
+        <div class="timebox"><strong id="hours">0</strong><span>Hours</span></div>
+        <div class="timebox"><strong id="minutes">0</strong><span>Minutes</span></div>
+        <div class="timebox"><strong id="seconds">0</strong><span>Seconds</span></div>
+      </div>
+      <p class="count-note">…aur yeh ginti kabhi rukne wali nahi hai 💕</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><div class="eyebrow">Our Memories</div><h2>Kuch Pal Jo Hamesha Yaad Rahenge</h2><p>Har tasveer mein ek kahani chhupi hai</p></div>
+    <div class="memories">
+      <article class="memory"><div class="memory-photo"><img src="images/memory-1.jpg" alt="Memory 1"><div class="placeholder">📷 Photo 1<br><small>images/memory-1.jpg</small></div></div><h3 data-edit data-key="memory1">Pehli mulaqat 🌸</h3></article>
+      <article class="memory"><div class="memory-photo"><img src="images/memory-2.jpg" alt="Memory 2"><div class="placeholder">📷 Photo 2<br><small>images/memory-2.jpg</small></div></div><h3 data-edit data-key="memory2">Pehli date ☕</h3></article>
+      <article class="memory"><div class="memory-photo"><img src="images/memory-3.jpg" alt="Memory 3"><div class="placeholder">📷 Photo 3<br><small>images/memory-3.jpg</small></div></div><h3 data-edit data-key="memory3">Woh din jab sab kuch perfect tha ✨</h3></article>
+      <article class="memory"><div class="memory-photo"><img src="images/memory-4.jpg" alt="Memory 4"><div class="placeholder">📷 Photo 4<br><small>images/memory-4.jpg</small></div></div><h3 data-edit data-key="memory4">Humari pehli trip 🚗</h3></article>
+      <article class="memory"><div class="memory-photo"><img src="images/memory-5.jpg" alt="Memory 5"><div class="placeholder">📷 Photo 5<br><small>images/memory-5.jpg</small></div></div><h3 data-edit data-key="memory5">Tumhari woh smile 😍</h3></article>
+      <article class="memory"><div class="memory-photo"><img src="images/memory-6.jpg" alt="Memory 6"><div class="placeholder">📷 Photo 6<br><small>images/memory-6.jpg</small></div></div><h3 data-edit data-key="memory6">Aaj, 9 mahine baad 💑</h3></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><div class="eyebrow">Our Story</div><h2>Humara Safar, Mahine Dar Mahine</h2></div>
+    <div class="story">
+      <div class="story-item"><div class="story-date">5 March 2026</div><h3 data-edit data-key="story1title">Jahan se sab shuru hua</h3><p data-edit data-key="story1">Yahan likho humari kahani kaise shuru hui. Pehli baat, pehli nazar, pehla "haan".</p></div>
+      <div class="story-item"><div class="story-date">April 2026</div><h3 data-edit data-key="story2title">Pehla mahina</h3><p data-edit data-key="story2">Woh pehli lambi call, woh late night baatein. Yahan apna yaadgar pal likho.</p></div>
+      <div class="story-item"><div class="story-date">June 2026</div><h3 data-edit data-key="story3title">Jab pata chala yeh pyaar hai</h3><p data-edit data-key="story3">Woh moment jab dil ne keh diya ki yahi hai. Yahan apne shabdon mein likho.</p></div>
+      <div class="story-item"><div class="story-date">September 2026</div><h3 data-edit data-key="story4title">Chhe mahine poore</h3><p data-edit data-key="story4">Half year of us. Yahan likho humne kaise celebrate kiya.</p></div>
+      <div class="story-item"><div class="story-date">5 December 2026</div><h3 data-edit data-key="story5title">9 mahine, aur ginti jaari hai</h3><p data-edit data-key="story5">Aaj. Yeh page tumhare liye. Aur aane wale har mahine ke liye.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><div class="eyebrow">A Letter For You</div><h2>Dil Se Kuch Baatein</h2></div>
+    <div class="letter">
+      <p data-edit data-key="letter1">Dear Jaan,</p>
+      <p data-edit data-key="letter2">Yahan apna letter likho. 5 March 2026 ko jab humne yeh safar shuru kiya tha, tab shayad humein nahi pata tha ki 9 mahine baad hum yahan honge, itne kareeb, itne apne.</p>
+      <p data-edit data-key="letter3">Tumne mere har din ko behtar banaya hai. Tumhari hasi, tumhara gussa, tumhari care, sab kuch mere liye duniya hai.</p>
+      <p data-edit data-key="letter4">Happy 9 month anniversary. Yeh sirf shuruaat hai. Aane wale har mahine, har saal, main tumhare saath hoon.</p>
+      <p class="sign" data-edit data-key="sign">Forever yours, Tumhara Naam</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head"><div class="eyebrow">9 Reasons</div><h2>9 Mahine, 9 Wajah Tumse Pyaar Karne Ki</h2></div>
+    <div class="reasons">
+      <div class="reason"><b>01</b><p data-edit data-key="reason1">Tumhari smile jo mera din bana deti hai</p></div>
+      <div class="reason"><b>02</b><p data-edit data-key="reason2">Jaise tum meri har chhoti baat yaad rakhti/rakhte ho</p></div>
+      <div class="reason"><b>03</b><p data-edit data-key="reason3">Tumhare saath bitaya har silence bhi khoobsurat lagta hai</p></div>
+      <div class="reason"><b>04</b><p data-edit data-key="reason4">Tum mujhe mujhse behtar jaante/jaanti ho</p></div>
+      <div class="reason"><b>05</b><p data-edit data-key="reason5">Tumhari woh "khaana khaya?" wali care</p></div>
+      <div class="reason"><b>06</b><p data-edit data-key="reason6">Tum meri strength bhi ho aur meri weakness bhi</p></div>
+      <div class="reason"><b>07</b><p data-edit data-key="reason7">Tumhare saath future sochna accha lagta hai</p></div>
+      <div class="reason"><b>08</b><p data-edit data-key="reason8">Tum mujhe hamesha believe karte/karti ho</p></div>
+      <div class="reason"><b>09</b><p data-edit data-key="reason9">Kyunki tum, tum ho. Bas.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="heart">❤️</div><h2>I Love You</h2><p data-edit data-key="footerText">9 mahine ho gaye, aur mujhe aaj bhi tumse utna hi pyaar hai jitna pehle din tha. Balki thoda zyada.</p><strong>Happy 9 Month Anniversary, Jaan 💕</strong><p><small>Made with ❤️ on 5 December 2026 • Tumhare Naam ki taraf se</small></p></footer>
+<p class="edit-hint">Edit Mode ON: kisi text par click karke badlo. Phir Save dabao.</p>
+<script>
+const start = new Date(2026, 2, 5, 0, 0, 0);
+function updateTimer(){
+  let diff=Math.max(0,Date.now()-start.getTime());
+  const d=Math.floor(diff/86400000); diff%=86400000;
+  const h=Math.floor(diff/3600000); diff%=3600000;
+  const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
+  document.getElementById('days').textContent=d;
+  document.getElementById('hours').textContent=h;
+  document.getElementById('minutes').textContent=m;
+  document.getElementById('seconds').textContent=s;
+}
+updateTimer();setInterval(updateTimer,1000);
+const editBtn=document.getElementById('editBtn'), saveBtn=document.getElementById('saveBtn'), resetBtn=document.getElementById('resetBtn');
+let editing=false;
+const editable=[...document.querySelectorAll('[data-edit]')];
+function setEditing(on){
+  editing=on;document.body.classList.toggle('editing-on',on);
+  editable.forEach(el=>{el.contentEditable=on?'true':'false';el.classList.toggle('editing',on)});
+  editBtn.textContent=on?'✏️ Editing ON':'✏️ Edit Mode';
+}
+editBtn.addEventListener('click',()=>setEditing(!editing));
+saveBtn.addEventListener('click',()=>{
+  const data={};editable.forEach(el=>data[el.dataset.key]=el.innerHTML);
+  localStorage.setItem('us-anniversary-edits',JSON.stringify(data));
+  setEditing(false);alert('Changes saved on this device/browser ❤️');
+});
+const saved=localStorage.getItem('us-anniversary-edits');
+if(saved){try{const data=JSON.parse(saved);editable.forEach(el=>{if(data[el.dataset.key]!==undefined)el.innerHTML=data[el.dataset.key]})}catch(e){}}
+resetBtn.addEventListener('click',()=>{if(confirm('Text edits reset kar dein?')){localStorage.removeItem('us-anniversary-edits');location.reload()}});
+</script>
+</body>
+</html>
